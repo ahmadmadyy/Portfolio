@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmed Mady — Robotics & Embedded Software Engineer</title>
+  <title>Ahmed Mady — Robotics and AI Engineer</title>
   <link
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Sora:wght@300;400;500;600;700&display=swap"
     rel="stylesheet">
@@ -45,13 +45,12 @@
           <div class="cc">// from firmware to full autonomy</div>
           <h1>
             Ahmed Mady<br>
-            <span class="hl">Robotics & Embedded</span><br>
-            Software Engineer
+            <span class="hl">Robotics and AI Engineer</span>
           </h1>
-          <div class="hero-location">Stuttgart, Baden-W&uuml;rttemberg, Germany</div>
+          <div class="hero-location">Reutlingen, Baden-W&uuml;rttemberg, Germany</div>
           <div class="tagline">
-            &gt; ROS 2 &middot; MoveIt 2 &middot; Embedded C++ &middot; SLAM &middot; Navigation
-            &middot; 3D Localization &middot; Fleet Management
+            &gt; ROS 2 &middot; MoveIt 2 &middot; SLAM &middot; Navigation
+            &middot; 3D Localization &middot; Fleet Management &middot; Physical AI Foundation Models
             <span class="blink">&#x2588;</span>
           </div>
           <div class="badges">
@@ -61,10 +60,10 @@
             <span class="badge">MoveIt 2</span>
             <span class="badge">Nav2</span>
             <span class="badge">SLAM</span>
-            <span class="badge">STM32</span>
-            <span class="badge">Jetson Orin</span>
-            <span class="badge">FreeRTOS</span>
             <span class="badge">Isaac Sim</span>
+            <span class="badge">Nodegraph</span>
+            <span class="badge">Imitation Learning</span>
+            <span class="badge">RL</span>
           </div>
           <div class="hero-cta">
             <a href="#projects" class="btn btn-p">&rarr; View Projects</a>
@@ -91,17 +90,17 @@
           <div class="sl">About Me</div>
           <h2 class="st">Where Hardware<br>Meets Intelligence</h2>
           <p>
-            I'm a Robotics & Embedded Software Engineer based in Stuttgart,
+            I'm a Robotics and AI Engineer based in Reutlingen,
             Baden-W&uuml;rttemberg, Germany, working on the 4NE-1 humanoid robot at
             Neura Robotics. I recently completed my MSc in Robotics and Artificial
             Intelligence at FAU Erlangen-N&uuml;rnberg, specializing in Planning
             &amp; Control and Human-Machine Interfaces.
           </p>
           <p>
-            My work spans humanoid manipulation, imitation learning, and sim-to-real
-            transfer &mdash; from collecting tele-operation data in the Neura Gym and
-            fine-tuning NVIDIA Isaac GR00T models, to bridging simulation and hardware
-            with Apple Vision Pro in Isaac Sim NeuraVerse.
+            My work spans humanoid manipulation, imitation learning, and autonomous
+            navigation &mdash; from supervising tele-operation data collection in
+            NeuraGym and fine-tuning Neuron AI v2 perception-language-action models, to
+            orchestrating skills with nodegraph and AURA AI on the 4NE-1 humanoid.
           </p>
           <p>
             I bridge the gap between bare-metal embedded systems and high-level
@@ -149,16 +148,16 @@
         </div>
         <div class="about-vis reveal">
           <div class="gif-card">
+            <video src="videos/laundry_robot_preview.mp4" poster="videos/laundry_robot_poster.jpg" muted loop autoplay playsinline preload="metadata"></video>
+            <div class="gl">Autonomous Laundry Robot</div>
+          </div>
+          <div class="gif-card">
             <video src="videos/fleet.mp4" muted loop autoplay playsinline></video>
             <div class="gl">Fleet Management</div>
           </div>
           <div class="gif-card">
             <video src="videos/bicopter.mp4" muted loop autoplay playsinline></video>
             <div class="gl">Computer Vision</div>
-          </div>
-          <div class="gif-card">
-            <video src="videos/poppy.mp4" muted loop autoplay playsinline></video>
-            <div class="gl">Poppy Robotic Arm</div>
           </div>
         </div>
       </div>
@@ -180,22 +179,40 @@
               class="cl-logo">
             <div>
               <div class="co">Neura Robotics</div>
-              <div class="role">Robotics Engineer &mdash; PoC Team, 4NE-1 Humanoid Robot</div>
+              <div class="role">Robotics and AI Engineer &mdash; PoC Team, 4NE-1 Humanoid Robot</div>
             </div>
           </div>
           <div class="per">Jun 2026 &mdash; Present &middot; Metzingen, Germany</div>
+
+          <h4 class="desc-title">Autonomous navigation &amp; localization &mdash; Gen4 humanoid</h4>
           <ul class="desc">
-            <li>Collected training data in the Neura Gym of the 4NE-1 humanoid robot performing household tasks (sorting clothes, loading/unloading washing machines and dryers) from tele-operation to train on using imitation learning for BSH client project.</li>
-            <li>Fine-tuned NVIDIA Isaac GR00T models using the recorded data to create a foundation perception-language-action (PLA) model.</li>
-            <li>Recorded tele-operation data in simulation using Apple Vision Pro within the Isaac Sim NeuraVerse environment, generating synthetic demonstrations for GR00T fine-tuning to replicate the simulated setup in hardware, bridging the sim-to-real gap for humanoid manipulation tasks.</li>
+            <li>Developed localization and autonomous navigation algorithms for NEURA's Gen4 humanoid robot.</li>
+            <li>Improved the autonomous docking stack for precise approach and alignment in front of stations.</li>
+            <li>Improved the human-following stack for robust person tracking and trailing in dynamic environments.</li>
+            <li>Improved the fleet management stack for coordinating multiple robots across shared environments.</li>
+            <li>Designed a POC applying PLA models to navigation, which achieved the highest accuracy of all navigation methods implemented.</li>
           </ul>
+
+          <h4 class="desc-title">BSH customer project &mdash; manipulation &amp; household tasks</h4>
+          <ul class="desc">
+            <li>Supervised data collection in NeuraGym, gathering ~1,000 two-minute teleoperation episodes across 9 manipulation tasks plus 4 driving tasks of 20-second episodes, and trained NEURA's Perception-Language-Action (PLA) models on the resulting datasets.</li>
+            <li>Trained 11 imitation-learning models for household laundry tasks: washer clothes loading, washer clothes unloading, washer door opening, washer door closing, the same four for the dryer, laundry basket carrying, basket placing, and clothes sorting.</li>
+            <li>Fine-tuned Neuron AI v2, NEURA Robotics' Perception-Language-Action foundation model, which fuses vision, tactile sensing, text prompts, microphone input, and memory; skill execution is orchestrated by nodegraph, with high-level orchestration by AURA AI, NEURA's intelligence model.</li>
+            <li>Implemented an orchestration layer coordinating multiple manipulation tasks with navigation, enabling fast execution of multi-step workflows via nodegraph and AURA AI.</li>
+            <li>Applied RECAP RL directly on robot hardware to improve the clothes-sorting task, raising task accuracy from 40% to 75%.</li>
+          </ul>
+
           <div class="tt">
             <span class="tag">4NE-1</span>
-            <span class="tag">Isaac GR00T</span>
+            <span class="tag">Neuron AI v2</span>
+            <span class="tag">AURA AI</span>
+            <span class="tag">Nodegraph</span>
+            <span class="tag">PLA Models</span>
             <span class="tag">Imitation Learning</span>
-            <span class="tag">Isaac Sim</span>
-            <span class="tag">Apple Vision Pro</span>
-            <span class="tag">Sim-to-Real</span>
+            <span class="tag">RL</span>
+            <span class="tag">Localization</span>
+            <span class="tag">Navigation</span>
+            <span class="tag">Fleet Management</span>
           </div>
         </div>
 

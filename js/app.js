@@ -74,14 +74,15 @@ const pG = document.getElementById('pGrid');
 P.forEach(p => {
   const c = document.createElement('div');
   c.className = 'pc reveal';
+  // Cards play a tiny preview clip (if provided); the full video loads only in the detail modal
   const media = p.video
-    ? `<video src="${p.video}" muted loop autoplay playsinline></video>`
+    ? `<video src="${p.preview || p.video}"${p.poster ? ` poster="${p.poster}"` : ''} muted loop autoplay playsinline preload="metadata"></video>`
     : `<img src="${p.img}" alt="${p.t}" loading="lazy">`;
   const pli = p.video
     ? `<div class="pli"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>`
     : '';
   c.innerHTML = `
-    <div class="pv">
+    <div class="pv${p.portrait ? ' portrait' : ''}">
       ${media}
       ${pli}
     </div>
@@ -100,9 +101,11 @@ P.forEach(p => {
 
 function openP(p) {
   const mediaHtml = p.video
-    ? `<video src="${p.video}" controls playsinline></video>`
+    ? `<video src="${p.video}"${p.poster ? ` poster="${p.poster}"` : ''} controls playsinline preload="metadata"></video>`
     : `<img src="${p.img}" alt="${p.t}">`;
-  document.getElementById('dVid').innerHTML = mediaHtml;
+  const dVid = document.getElementById('dVid');
+  dVid.classList.toggle('portrait', !!p.portrait);
+  dVid.innerHTML = mediaHtml;
   document.getElementById('dBody').innerHTML =
     `<h2>${p.t}</h2><div class="dr">${p.r}</div><div class="ddes">${p.fd}</div>` +
     `<div class="dft"><h4>Key Technical Details</h4>${p.ft.map(f => `<div class="fi">${f}</div>`).join('')}</div>` +

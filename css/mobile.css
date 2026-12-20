@@ -162,6 +162,10 @@
   .dvid img,
   .dvid video { height: 100%; object-fit: cover }
 
+  /* portrait videos keep their original aspect ratio */
+  .dvid.portrait { aspect-ratio: auto; height: 70vh }
+  .dvid.portrait video { object-fit: contain }
+
   /* body padding tighter */
   .dbody { padding: 1.5rem 1.25rem }
 

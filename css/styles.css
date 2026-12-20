@@ -464,6 +464,16 @@ section { position: relative; z-index: 1; padding: 6rem 2rem }
 }
 .ti .per { font-size: .76rem; color: var(--t3); margin-bottom: 1rem }
 .ti .desc { color: var(--t2); font-size: .9rem }
+.ti .desc-title {
+  font-family: var(--mono);
+  font-size: .82rem;
+  font-weight: 500;
+  color: var(--t1);
+  margin: 1.25rem 0 .75rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px dashed var(--bdr);
+}
+.ti .per + .desc-title { margin-top: .25rem }
 .ti .desc li {
   margin-bottom: .4rem;
   list-style: none;
@@ -686,6 +696,12 @@ section { position: relative; z-index: 1; padding: 6rem 2rem }
   background: #000;
 }
 .dvid img, .dvid video { width: 100%; height: 100%; object-fit: cover }
+/* Portrait videos: keep the original aspect ratio, never crop */
+.dvid.portrait { aspect-ratio: auto; height: min(78vh, 680px) }
+.dvid.portrait video { object-fit: contain; background: #000 }
+/* Projects grid card: show the video at its native 4:5 ratio */
+.pv.portrait { aspect-ratio: 4 / 5 }
+.pv.portrait video { object-fit: contain }
 .dbody { padding: 2.5rem; position: relative }
 .dbody h2 {
   font-size: 1.8rem;

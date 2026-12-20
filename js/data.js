@@ -3,6 +3,25 @@
 // ─────────────────────────────────────────────
 const P = [
   {
+    t: "Autonomous Laundry Robot",
+    d: "4NE-1 humanoid autonomously loading and unloading washers and dryers, driven by 11 imitation-learning skills on Neuron AI v2.",
+    img: "pictures/gtc/team.jpg",
+    video: "videos/laundry_robot.mp4",
+    preview: "videos/laundry_robot_preview.mp4",
+    poster: "videos/laundry_robot_poster.jpg",
+    portrait: true,
+    tags: ["Neuron AI v2", "AURA AI", "Imitation Learning"],
+    r: "Neura Robotics",
+    fd: "Trained 11 models using imitation learning for household laundry tasks: washer clothes loading, washer door closing, washer door opening, washer clothes unloading, the same four for the dryer, basket carrying, and basket placing. The fine-tuned foundation model is Neuron AI v2 by NEURA Robotics, a Perception-Language-Action (PLA) model that uses vision, tactile sensing, text input prompts, microphones, and memory. Skills are orchestrated by nodegraph, with high-level orchestration by AURA AI, NEURA's intelligence model. Navigation was also a PLA, using only vision and the robot's odometry. The project was presented at NVIDIA GTC 2026 in Berlin.",
+    ft: [
+      "11 imitation-learning models for washer, dryer, and basket tasks",
+      "Neuron AI v2 PLA foundation model: vision, tactile, text prompt, audio, and memory",
+      "Skill orchestration with nodegraph and high-level orchestration by AURA AI",
+      "Navigation PLA using only vision and robot odometry",
+      "Presented at NVIDIA GTC 2026 in Berlin"
+    ]
+  },
+  {
     t: "Humanoid & AGV Fleet Management",
     d: "Fleet control for humanoid G1 robots and AGVs using VDA 5050, SIMOVE Fleet Manager.",
     img: "https://media.giphy.com/media/QNFhOolVeCzPQ2Mx85/giphy.gif",
@@ -263,16 +282,16 @@ const CERTS = [
 const EXP = [
   {
     company: "Neura Robotics",
-    role: "Robotics Engineer",
+    role: "Robotics and AI Engineer",
     sub: "PoC Team for 4NE1 Humanoid Robot",
     logo: "logos/neura.jpg",
     start: "Jun 2026",
     end: "Present",
     location: "Metzingen, Germany",
-    desc: "Collected training data in the Neura Gym of the 4NE-1 humanoid robot performing household tasks (sorting clothes, loading/unloading washing machines and dryers) from tele-operation to train on using imitation learning for BSH client project.",
+    desc: "Autonomous navigation & localization for the Gen4 humanoid, and the BSH customer project for manipulation & household tasks.",
     bullets: [
-      "Fine-tuned NVIDIA Isaac GR00T models using the recorded data to create a foundation perception-language-action (PLA) model.",
-      "Recorded tele-operation data in simulation using Apple Vision Pro within the Isaac Sim NeuraVerse environment, generating synthetic demonstrations for GR00T fine-tuning to replicate the simulated setup in hardware, bridging the sim-to-real gap for humanoid manipulation tasks."
+      "Developed localization and autonomous navigation algorithms; improved the docking, human-following, and fleet management stacks.",
+      "Trained 11 imitation-learning models for household laundry tasks by fine-tuning Neuron AI v2, orchestrated by nodegraph and AURA AI."
     ]
   },
   {
@@ -293,6 +312,18 @@ const EXP = [
 //  Blog Posts
 // ─────────────────────────────────────────────
 const BLOGS = [
+  {
+    t: "Autonomous Laundry Robot at NVIDIA GTC 2026 – Berlin",
+    dt: "NEURA Robotics · BSH Project · NVIDIA GTC 2026",
+    img: "pictures/gtc/team.jpg",
+    gallery: [
+      "pictures/gtc/team.jpg",
+      "pictures/gtc/gtc26.jpg",
+      "pictures/gtc/robot.jpg"
+    ],
+    tags: ["Physical AI", "Imitation Learning", "Neuron AI v2", "AURA AI", "NVIDIA GTC 2026"],
+    content: `<p>Proud to share that our autonomous laundry robot project was presented at <strong>NVIDIA GTC 2026 in Berlin</strong>! Together with the NEURA Robotics team and our partner BSH, we showed the 4NE-1 humanoid robot handling real household laundry tasks on the show floor.</p><p>The robot loads and unloads washing machines and dryers, opens and closes their doors, and carries and places laundry baskets. In total, we trained <strong>11 imitation-learning models</strong>: washer clothes loading, washer door closing, washer door opening, washer clothes unloading, the same four for the dryer, basket carrying, and basket placing.</p><p><strong>How it works:</strong></p><ul style="margin:1rem 0 1rem 1.5rem;color:var(--t2);line-height:2"><li>The fine-tuned foundation model is <strong>Neuron AI v2</strong> by NEURA Robotics, a Perception-Language-Action (PLA) model that uses vision, tactile sensing, text input prompts, microphones, and memory</li><li>Skills are orchestrated by <strong>nodegraph</strong>, with high-level orchestration by <strong>AURA AI</strong>, NEURA's intelligence model</li><li>Navigation is also a PLA, using only vision and the robot's odometry</li></ul><p>It was an amazing experience to demonstrate physical AI live to the GTC audience, and a great moment for the whole team. Thank you to everyone at NEURA Robotics and BSH who made this possible!</p><p>A special personal thank you to my colleagues <strong>Sofia Sahib</strong>, <strong>Pranav Khisti</strong>, <strong>Jonas Steffan</strong>, and <strong>Vishal Shendge</strong> &mdash; it was a pleasure building this with you.</p>`
+  },
   {
     t: "Master's Thesis Defense – Multimodal Reasoning for Robotic Manipulation",
     dt: "FAU FAPS · Fraunhofer IGCV",
